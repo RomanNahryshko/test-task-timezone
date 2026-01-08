@@ -1,3 +1,4 @@
+import Flag from 'react-world-flags';
 import type { TimeAnalysis } from '../../types';
 import { TimePeriod } from '../../types';
 
@@ -36,6 +37,7 @@ export function TimezoneCard({
     >
       <div className="flex items-start justify-between mb-2">
         <div className="flex items-center gap-2">
+          <Flag code={ flag } className={'h-14px w-[20px]'} />
           <span className="text-xl">{flag}</span>
           <h3 className={`font-semibold ${textColor}`}>{label}</h3>
         </div>

@@ -26,22 +26,22 @@ export function SourceTimePicker({
       </h2>
       <div className="flex flex-wrap gap-4 items-end">
         <div>
-          <label className="block  dark:text-[#fff] text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor='source-timezone' className="block  dark:text-[#fff] text-sm font-medium text-gray-700 mb-1">
             Timezone
           </label>
-          <TimezoneSelect value={timezone} onChange={onTimezoneChange} />
+          <TimezoneSelect id="source-timezone" value={timezone} onChange={onTimezoneChange} />
         </div>
         <div>
-          <label className="block text-sm dark:text-[#fff] font-medium text-gray-700 mb-1">
+          <label htmlFor='source-date' className="block text-sm dark:text-[#fff] font-medium text-gray-700 mb-1">
             Date
           </label>
-          <DatePicker value={date} onChange={onDateChange} />
+          <DatePicker id="source-date" value={date} onChange={onDateChange} />
         </div>
         <div>
-          <label className="block dark:text-[#fff] text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor='source-time' className="block dark:text-[#fff] text-sm font-medium text-gray-700 mb-1">
             Time
           </label>
-          <TimePicker value={time} onChange={onTimeChange} />
+          <TimePicker id="source-time" value={time} onChange={onTimeChange} />
         </div>
       </div>
     </div>

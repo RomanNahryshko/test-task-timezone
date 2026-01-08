@@ -22,7 +22,7 @@ interface TimeSlotScore {
  * pick top 3 variants for meetins
  * 
  * - Perfect: 09:00-18:00 (Morning + Afternoon)
- * - Acceptable: 06:00-09:00 или 18:00-22:00 (EarlyMorning + Evening)
+ * - Acceptable: 06:00-09:00 or 18:00-22:00 (EarlyMorning + Evening)
  * - Not suitable: 22:00-06:00 (Night)
  */
 export function findBestMeetingTimes(
@@ -81,7 +81,7 @@ export function findBestMeetingTimes(
       });
       
       // Calculate total score:
-      // Perfect = 100 баллов, Acceptable = 60, Not suitable = 0
+      // Perfect = 100, Acceptable = 60, Not suitable = 0
       const totalScore = (perfectCount * 100) + (acceptableCount * 60) + (notSuitableCount * 0);
       
       slots.push({
@@ -124,13 +124,13 @@ export function findBestMeetingTimes(
     if (slot.notSuitableCount === 0 && slot.perfectCount === totalParticipants) {
       rating = Rating.Excellent; // all perfect
     } else if (slot.notSuitableCount === 0 && slot.perfectCount >= totalParticipants * 0.5) {
-      rating = Rating.Good; // min 50% в perfect, остальные acceptable
+      rating = Rating.Good; // min 50% в perfect, other acceptable
     } else if (slot.notSuitableCount === 0) {
-      rating = Rating.Acceptable; // all in acceptable и
+      rating = Rating.Acceptable; // all in acceptable
     } else if (slot.notSuitableCount <= totalParticipants * 0.3) {
       rating = Rating.Acceptable; // up to 30% not suitable
     } else {
-      rating = Rating.Poor; // Больше 30% в not suitable
+      rating = Rating.Poor; // More then 30% in not suitable
     }
     
     return {

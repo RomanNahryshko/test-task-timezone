@@ -59,6 +59,3 @@ src/
 - **12:00-18:00** — light green (working day) ☀️
 - **18:00-22:00** — light blue (evening) 🏠
 - **22:00-06:00** — dark blue (night) 🌙
-
-
-Translated with DeepL.com (free version)

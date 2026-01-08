@@ -1,15 +1,13 @@
 @import "tailwindcss";
 
-/* Tailwind CSS v4 - включаем dark mode через @variant */
 @variant dark (&:where(.dark, .dark *));
 
-/* Базовые стили */
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
-  color-scheme: light dark;
+  color-scheme: light;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -17,18 +15,22 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Плавный переход между темами */
 * {
   transition: background-color 200ms ease-in-out, border-color 200ms ease-in-out;
+}
+
+.dark {
+  color-scheme: #353935;
 }
 
 .dark body {
   background-color: #ccc;
 }
 
-#root {
-  margin: 0 auto;
-  padding: 2rem;
+button,
+select,
+option {
+  cursor: pointer;
 }
 
 .logo {
@@ -73,7 +75,6 @@
   color: #aaa;
 }
 
-/* Стили для скроллбара */
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;

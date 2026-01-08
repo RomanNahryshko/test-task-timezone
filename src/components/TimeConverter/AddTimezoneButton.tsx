@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { POPULAR_TIMEZONES } from '../../constants/timezones';
+import Flag from 'react-world-flags';
 
 interface AddTimezoneButtonProps {
   onAdd: (timezone: string) => void;
@@ -42,7 +43,7 @@ export function AddTimezoneButton({ onAdd, excludedTimezones }: AddTimezoneButto
                 }}
                 className="w-full text-left px-4 py-2 hover:bg-gray-100 transition-colors flex items-center gap-2"
               >
-                <span>{tz.flag}</span>
+                <Flag code={tz.flag } className='w-[20px] h-[14px]' />
                 <span>{tz.label}</span>
               </button>
             ))}

@@ -26,22 +26,22 @@ export function MeetingTimeSelector({
       </h2>
       <div className="flex flex-wrap gap-4 items-end">
         <div>
-          <label className="block dark:text-white text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor='meeting-timezone' className="block dark:text-white text-sm font-medium text-gray-700 mb-1">
             Meeting's timezone
           </label>
-          <TimezoneSelect value={timezone} onChange={onTimezoneChange} />
+          <TimezoneSelect id="meeting-timezone" value={timezone} onChange={onTimezoneChange} />
         </div>
         <div>
-          <label className="block text-sm dark:text-white font-medium text-gray-700 mb-1">
+          <label htmlFor='meeting-date' className="block text-sm dark:text-white font-medium text-gray-700 mb-1">
             Date
           </label>
-          <DatePicker value={date} onChange={onDateChange} />
+          <DatePicker id="meeting-date" value={date} onChange={onDateChange} />
         </div>
         <div>
-          <label className="block text-sm dark:text-white font-medium text-gray-700 mb-1">
+          <label htmlFor='meeting-time' className="block text-sm dark:text-white font-medium text-gray-700 mb-1">
             Time
           </label>
-          <TimePicker value={time} onChange={onTimeChange} />
+          <TimePicker id="meeting-time" value={time} onChange={onTimeChange} />
         </div>
       </div>
     </div>

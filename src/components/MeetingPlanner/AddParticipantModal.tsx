@@ -44,24 +44,25 @@ export function AddParticipantModal({ isOpen, onClose, onAdd }: AddParticipantMo
         </h2>
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">
+            <label htmlFor='modal-name' className="block text-sm font-medium text-gray-700 mb-1">
               Name
             </label>
             <input
+              id="modal-name"
               type="text"
               value={name}
               onChange={(e) => setName(e.target.value)}
               className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-              placeholder="Roman"
+              placeholder="John Doe"
               required
               autoFocus
             />
           </div>
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">
+            <label htmlFor='modal-timezone' className="block text-sm font-medium text-gray-700 mb-1">
               Timezone
             </label>
-            <TimezoneSelect value={timezone} onChange={setTimezone} />
+            <TimezoneSelect id="modal-timezone" value={timezone} onChange={setTimezone} />
           </div>
           <div className="flex gap-3 justify-end">
             <button
